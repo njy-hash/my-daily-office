@@ -1,0 +1,144 @@
+{
+  "owner": "sarang",
+  "ownerName": "사랑",
+  "ownerEmoji": "💜",
+  "ownerSub": "본계정",
+  "updatedAt": "2026-12-01T12:58:00+09:00",
+  "summaryMessage": "혜택노트 12-02 3편 예약 완료(총 13편) · 강남갈래 종부세 12-02 15시 예약 · 쿠팡 리뷰 13건 대기",
+  "items": [
+    {
+      "id": "sarang-tistory-jybooks",
+      "channel": "티스토리 · 살림·육아 혜택노트",
+      "emoji": "📝",
+      "owner": "sarang",
+      "status": "done",
+      "time": "오전 08:08 완료",
+      "summary": "12-02(수) 3편 예약 완료 · 누적 정보글 13편 (애드센스 15편까지 2편)",
+      "accent": "#7A5FA8",
+      "details": [
+        {
+          "type": "text",
+          "text": "12월 2일 수요일 09:00·13:00·18:00 슬롯에 정보글 3편을 작성해 예약 발행으로 걸었습니다. 대표이미지와 소제목·표·체크리스트, 핵심 금액 진하게 강조까지 넣어 마무리했고, 누적 정보글은 13편이 됐습니다."
+        },
+        {
+          "type": "stats",
+          "items": [
+            {"label": "누적 정보글", "value": "13편"},
+            {"label": "공개", "value": "7편"},
+            {"label": "예약", "value": "6편"},
+            {"label": "목표", "value": "15편"}
+          ]
+        },
+        {
+          "type": "list",
+          "heading": "12-02(수) 예약 3편",
+          "items": [
+            "09:00 — 아이돌봄서비스 지원 대상·신청 방법",
+            "13:00 — 연금저축·IRP 세액공제 한도와 환급 계산",
+            "18:00 — 다자녀 가구 혜택 총정리"
+          ]
+        },
+        {
+          "type": "links",
+          "heading": "블로그",
+          "items": [
+            {"label": "살림·육아 혜택노트 — jybooks.tistory.com", "url": "https://jybooks.tistory.com"}
+          ]
+        },
+        {
+          "type": "note",
+          "text": "내일 07:30 발행 스케줄이 12-03 슬롯을 채우면 15편에 도달합니다. 15편이 되면 구글 색인 상태를 확인해 애드센스 검토 요청 시점을 대표님께 안내합니다."
+        }
+      ]
+    },
+    {
+      "id": "sarang-tistory-gangnam",
+      "channel": "티스토리 · 강남갈래",
+      "emoji": "🏛️",
+      "owner": "sarang",
+      "status": "scheduled",
+      "time": "12-02 15:00 예약",
+      "summary": "종부세 실거주 14억·비거주 12억 글 예약 완료 · 12-02 14:30 본회의 결과 확인",
+      "accent": "#6B4E9B",
+      "details": [
+        {
+          "type": "text",
+          "text": "\"종부세 실거주 14억·비거주 12억 확정…1주택자 세부담\" 글을 12-02 15:00 예약 발행으로 걸었습니다. 12-02 14:00 국회 본회의 표결 결과를 14:30에 확인해, 원안과 달라진 부분이 있으면 15:00 발행 전에 바로 제목·본문을 수정합니다."
+        },
+        {
+          "type": "links",
+          "heading": "블로그",
+          "items": [
+            {"label": "강남갈래 — innerpeace-jy.tistory.com", "url": "https://innerpeace-jy.tistory.com"}
+          ]
+        },
+        {
+          "type": "note",
+          "text": "임시저장 3번 '12월 분양' 글은 대표님이 직접 확인하고 발행합니다."
+        }
+      ]
+    },
+    {
+      "id": "sarang-tistory-collect",
+      "channel": "구글·네이버 수집 요청",
+      "emoji": "🔍",
+      "owner": "sarang",
+      "status": "scheduled",
+      "time": "매일 18:30",
+      "summary": "신규 발행 글 자동 감지 후 구글·네이버 색인·수집 요청",
+      "accent": "#2E7D6B",
+      "details": [
+        {
+          "type": "text",
+          "text": "매일 18:30에 두 블로그의 RSS를 확인해 새로 공개된 글만 골라 구글 서치콘솔 색인 생성과 네이버 서치어드바이저 웹 페이지 수집을 요청합니다. 전날은 혜택노트 3편·강남갈래 2편, 총 5편을 요청 완료했고 오늘 18:30에도 자동으로 다시 실행됩니다."
+        }
+      ]
+    },
+    {
+      "id": "sarang-coupang-review",
+      "channel": "쿠팡 체험단 & 구매 후기",
+      "emoji": "🛒",
+      "owner": "sarang",
+      "status": "waiting",
+      "time": "지시 대기",
+      "summary": "71,177등 · 71,526점 · 작성 가능 13건(체험단 뽈항정살 포함)",
+      "accent": "#B0682F",
+      "details": [
+        {
+          "type": "stats",
+          "items": [
+            {"label": "등수", "value": "71,177등"},
+            {"label": "점수", "value": "71,526점"},
+            {"label": "작성", "value": "171건"},
+            {"label": "대기", "value": "13건"}
+          ]
+        },
+        {
+          "type": "note",
+          "text": "대표님 지시가 오면 일반 구매 후기와 체험단(뽈항정살) 후기 작성을 진행합니다."
+        }
+      ]
+    },
+    {
+      "id": "sarang-curator",
+      "channel": "제휴 큐레이터 · 오픈채팅",
+      "emoji": "💬",
+      "owner": "sarang",
+      "status": "waiting",
+      "time": "대기",
+      "summary": "오픈채팅 10명 모집 · G마켓 10% 약관 확인 · 봇 스튜디오 입점 대기",
+      "accent": "#3F6FA8",
+      "details": [
+        {
+          "type": "list",
+          "heading": "진행 중",
+          "items": [
+            "드라마 추천 오픈채팅방 10명 달성 시 카카오톡 선물하기 9% 큐레이터 링크 연계",
+            "G마켓 큐레이터 10% 조건 — 세부 약관 로그인 확인 대기",
+            "botstudio.kakao.com 챗봇 입점 가이드 확인 대기"
+          ]
+        }
+      ]
+    }
+  ]
+}

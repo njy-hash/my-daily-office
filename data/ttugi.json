@@ -3,56 +3,105 @@
   "ownerName": "뚜기",
   "ownerEmoji": "🐥",
   "ownerSub": "서브폰",
-  "updatedAt": "2026-12-02T06:05:00+09:00",
-  "summaryMessage": "디자인허브 심사 끝 — 승인 8·거부 12 · 지식iN 첫 채택 1건 · 오늘 채움갈래 10:00·꽃길갈래 13:00 대기",
+  "updatedAt": "2026-12-02T10:52:00+09:00",
+  "summaryMessage": "채움갈래 10건 등록·검증 완료(직링크 6·샵 홈 4) · 오늘 13:00 꽃길갈래 10건 대기",
   "items": [
     {
       "id": "kin-chaeum",
       "channel": "지식iN · 채움갈래",
       "emoji": "✍️",
       "owner": "ttugi",
-      "status": "waiting",
-      "time": "오늘 오전 10:00",
+      "status": "done",
+      "time": "오늘 10:52 완료",
       "accent": "#3F6FA8",
-      "summary": "오늘 10:00 10건 예정 · 어제 등록한 채움 10건 조회 683회",
+      "summary": "오늘 10건 등록·검증 완료 · 직링크 6 + 샵 홈 4 · 제외 기준 위반 0건",
       "details": [
         {
           "type": "text",
-          "text": "어제 10:00에 등록한 채움갈래 10건은 전부 정상 게시 상태입니다(삭제 0). 오늘 10:00에 다음 10건이 자동 실행됩니다."
+          "text": "오늘 10:20~10:50에 채움갈래 지식iN 10건을 등록하고, 등록된 답변을 PC 상세에서 다시 열어 전부 확인했습니다(3단락+빈 줄·클릭 링크·공정위 문구·태그 2개)."
         },
         {
           "type": "stats",
           "items": [
             {
-              "label": "전체 답변",
-              "value": "76건"
+              "label": "오늘 등록",
+              "value": "10건"
             },
             {
-              "label": "채택",
-              "value": "1건"
+              "label": "직링크",
+              "value": "6건"
             },
             {
-              "label": "내공",
-              "value": "1,898"
+              "label": "샵 홈",
+              "value": "4건"
             },
             {
-              "label": "어제 20건 조회",
-              "value": "2,024회"
+              "label": "검증",
+              "value": "10/10"
             }
           ]
         },
         {
           "type": "list",
-          "heading": "어제 10건 성과",
+          "heading": "오늘 연결한 상품 6종",
           "items": [
-            "조회 683회 · 답변 수는 등록 직후보다 대부분 늘어 7개까지 붙은 질문도 있음",
-            "가장 많이 읽힌 글 — 캠핑용 휴대 가습기 154회",
-            "비공개 질문(보일러) 102회 · 생성형 질문(캠핑 가습기)도 정상 노출"
+            "신일 파티션 히터 — 아파트 안방 결로 질문",
+            "케어팟 미니 제로 가습기 — 누울 때 기침(침실) 질문",
+            "에어메이드 가열식 가습기 — 콧속 건조·피딱지 질문",
+            "보이러 풋워머 — 새벽마다 발이 시려 깨는 어머니 질문",
+            "바자르 겨울 차렵이불 — 이불 덮으면 아토피 가려움 질문",
+            "삼성 비스포크 AI 김치냉장고 4도어 490L — 김치냉장고 구입·기존 냉장고 처리 질문"
+          ]
+        },
+        {
+          "type": "links",
+          "heading": "오늘 질문 10건",
+          "items": [
+            {
+              "label": "1. 아파트 안방내벽 결로 (신일 파티션 히터)",
+              "url": "https://kin.naver.com/qna/detail.naver?dirId=8080101&docId=496173730"
+            },
+            {
+              "label": "2. 누울 때 유독 기침 (케어팟 가습기)",
+              "url": "https://kin.naver.com/qna/detail.naver?dirId=7010101&docId=496170187"
+            },
+            {
+              "label": "3. 콧속 건조·피딱지 (에어메이드 가습기)",
+              "url": "https://kin.naver.com/qna/detail.naver?dirId=70102&docId=496179351"
+            },
+            {
+              "label": "4. 새벽에 발이 시려 깨는 어머니 (보이러 풋워머)",
+              "url": "https://kin.naver.com/qna/detail.naver?dirId=70301&docId=496105093"
+            },
+            {
+              "label": "5. 이불 덮으면 아토피 가려움 (바자르 차렵이불)",
+              "url": "https://kin.naver.com/qna/detail.naver?dirId=70111&docId=496119195"
+            },
+            {
+              "label": "6. 김치냉장고 구입·기존 냉장고 처리 (삼성 490L)",
+              "url": "https://kin.naver.com/qna/detail.naver?dirId=50104&docId=496155136"
+            },
+            {
+              "label": "7. 방 곰팡이 결로 (샵 홈)",
+              "url": "https://kin.naver.com/qna/detail.naver?dirId=8080101&docId=496153441"
+            },
+            {
+              "label": "8. 피부 건조·밤 가려움 (샵 홈)",
+              "url": "https://kin.naver.com/qna/detail.naver?dirId=70111&docId=496179910"
+            },
+            {
+              "label": "9. 다리 부종·압박스타킹 (샵 홈)",
+              "url": "https://kin.naver.com/qna/detail.naver?dirId=70117&docId=496179970"
+            },
+            {
+              "label": "10. 손발 냉증·피로 (샵 홈)",
+              "url": "https://kin.naver.com/qna/detail.naver?dirId=70117&docId=496105240"
+            }
           ]
         },
         {
           "type": "note",
-          "text": "지난주 답변 20개·답변일 1일로 보너스 내공이 붙어 내공이 1,473 → 1,898로 올랐습니다. 오늘도 후보는 모바일 상세로 채택·생성형·비공개를 먼저 걸러내고 등록합니다."
+          "text": "이번엔 후보를 모바일 상세 JSON으로 먼저 걸러 비공개·채택 완료·네이버 생성형 질문이 한 건도 섞이지 않았습니다. 다만 최근 겨울 침구·이불 보관 질문이 사실상 없어 브랜든 이불 압축 파우치는 이번에 쓰지 못했고, 대신 샵 신상품인 김치냉장고로 6번째 직링크를 채웠습니다."
         }
       ]
     },

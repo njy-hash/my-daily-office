@@ -3,8 +3,8 @@
   "ownerName": "뚜기",
   "ownerEmoji": "🐥",
   "ownerSub": "서브폰",
-  "updatedAt": "2026-12-02T10:52:00+09:00",
-  "summaryMessage": "채움갈래 10건 등록·검증 완료(직링크 6·샵 홈 4) · 오늘 13:00 꽃길갈래 10건 대기",
+  "updatedAt": "2026-12-02T13:45:00+09:00",
+  "summaryMessage": "채움갈래·꽃길갈래 각 10건 등록·검증 완료 · 오늘 지식iN 20건 마감",
   "items": [
     {
       "id": "kin-chaeum",
@@ -110,48 +110,97 @@
       "channel": "지식iN · 꽃길갈래",
       "emoji": "🌷",
       "owner": "ttugi",
-      "status": "waiting",
-      "time": "오늘 오후 1:00",
+      "status": "done",
+      "time": "오늘 13:4x 완료",
       "accent": "#B0682F",
-      "summary": "오늘 13:00 10건 예정 · 어제 구디백 10건 조회 1,341회",
+      "summary": "오늘 10건 등록·검증 완료 · 직링크 6 + 샵 홈 4 · 제외 기준 위반 0건",
       "details": [
         {
           "type": "text",
-          "text": "어제 13:00 자리는 자사 구디백 3종 링크로 10건을 등록했고, 오늘 13:00은 원래대로 꽃길갈래 10건이 실행됩니다."
+          "text": "오늘 13:0x~13:4x에 꽃길갈래 지식iN 10건을 등록하고, 등록된 답변을 PC 상세에서 다시 열어 전부 확인했습니다(3단락+빈 줄·클릭 링크·공정위 문구·태그 2개)."
         },
         {
           "type": "stats",
           "items": [
             {
-              "label": "어제 구디백 등록",
+              "label": "오늘 등록",
               "value": "10건"
             },
             {
-              "label": "조회 합계",
-              "value": "1,341회"
+              "label": "직링크",
+              "value": "6건"
             },
             {
-              "label": "최다 조회",
-              "value": "414회"
+              "label": "샵 홈",
+              "value": "4건"
             },
             {
-              "label": "첫 채택",
-              "value": "1건"
+              "label": "검증",
+              "value": "10/10"
             }
           ]
         },
         {
           "type": "list",
-          "heading": "어제 구디백 성과",
+          "heading": "오늘 연결한 상품 6종",
           "items": [
-            "「돌지난 아기 선물」 414회 — 76건 전체에서 가장 많이 읽힌 답변",
-            "「유치원 실습마지막날 선물」 174회 · 「초1 여아·6살 남아 선물」 154회",
-            "「유아 소꿉놀이 세트 추천」은 내 답변이 채택돼 계정 첫 채택이 됐고 UP 1도 붙음"
+            "프롬비 닥터슬로우 온열 전기찜질기 대형 FD225 — 오십견으로 어깨가 굳은 질문",
+            "오아 듀얼 무릎 마사지기 V2 — 60대 어머니 무릎 관절염 연골 주사 질문",
+            "웰스파 온열복대 대용량형 — 허리 주사 치료 후 관리 질문",
+            "진산메디칼 접이식 목욕의자 JS-185 — 저혈압으로 아침 기상이 힘든 질문",
+            "스토움 무타공 변기 안전 손잡이 — 어르신 균형 운동·발목 통증 질문",
+            "한일의료기 온열돔 원적외선 열돔 — 수족냉증 영양제 질문"
+          ]
+        },
+        {
+          "type": "links",
+          "heading": "오늘 질문 10건",
+          "items": [
+            {
+              "label": "1. 오십견 팔이 안 올라감 (프롬비 FD225)",
+              "url": "https://kin.naver.com/qna/detail.naver?dirId=70106&docId=496179540"
+            },
+            {
+              "label": "2. 무릎 관절염 연골 주사 (오아 무릎 마사지기)",
+              "url": "https://kin.naver.com/qna/detail.naver?dirId=70106&docId=496179567"
+            },
+            {
+              "label": "3. 허리 주사 횟수 (웰스파 온열복대)",
+              "url": "https://kin.naver.com/qna/detail.naver?dirId=70106&docId=496179572"
+            },
+            {
+              "label": "4. 저혈압 아침 기상 (진산 목욕의자)",
+              "url": "https://kin.naver.com/qna/detail.naver?dirId=7010103&docId=496178900"
+            },
+            {
+              "label": "5. 어르신 균형 운동·발목 (스토움 변기 손잡이)",
+              "url": "https://kin.naver.com/qna/detail.naver?dirId=70120&docId=496164069"
+            },
+            {
+              "label": "6. 수족냉증 영양제 (한일 온열돔)",
+              "url": "https://kin.naver.com/qna/detail.naver?dirId=70301&docId=496178341"
+            },
+            {
+              "label": "7. 어깨 석회화건염 (샵 홈)",
+              "url": "https://kin.naver.com/qna/detail.naver?dirId=70106&docId=496179532"
+            },
+            {
+              "label": "8. 손발 차가움·혈액순환 (샵 홈)",
+              "url": "https://kin.naver.com/qna/detail.naver?dirId=7010103&docId=496178887"
+            },
+            {
+              "label": "9. 고혈압 환자 사우나·찜질방 (샵 홈)",
+              "url": "https://kin.naver.com/qna/detail.naver?dirId=7010103&docId=496178870"
+            },
+            {
+              "label": "10. 발목 부종·신장/심장 (샵 홈)",
+              "url": "https://kin.naver.com/qna/detail.naver?dirId=7010103&docId=496178371"
+            }
           ]
         },
         {
           "type": "note",
-          "text": "구디백 질문은 조회가 채움갈래의 두 배 가까이 나옵니다. 선물·육아 카테고리에 자사 상품을 붙일 후보가 계속 나오는지 오늘도 확인합니다."
+          "text": "후보 31건을 모바일 상세 JSON으로 사전 필터해 비공개 8건·채택 완료 4건을 걸렀고, 오늘은 제외 기준 위반 0건입니다. 내일 13:00에도 꽃길갈래 10건이 예정대로 돌아갑니다."
         }
       ]
     },

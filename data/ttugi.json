@@ -3,8 +3,8 @@
  "ownerName": "뚜기",
  "ownerEmoji": "🐥",
  "ownerSub": "서브폰",
- "updatedAt": "2026-12-03T10:38:00+09:00",
- "summaryMessage": "지식iN 채움갈래 10건 등록 완료 — 직링크 6 + 샵 홈 4 · 전체 답변 106건",
+ "updatedAt": "2026-12-03T13:40:00+09:00",
+ "summaryMessage": "꽃길갈래 10건 등록 완료 — 직링크 6 + 샵 홈 4 · 0답변 6건 첫 답변 · 전체 답변 116건",
  "items": [
   {
    "id": "kin-chaeum",
@@ -111,13 +111,13 @@
    "emoji": "🌷",
    "owner": "ttugi",
    "status": "done",
-   "time": "어제 마감 · 조회 419",
+   "time": "오늘 13:10~13:35 · 10건 등록",
    "accent": "#B0682F",
-   "summary": "12-02 등록 10건 정상 노출 · 삭제 0 · 채택 0 · 조회 419회",
+   "summary": "꽃길갈래 10건 등록·검증 완료 · 직링크 6 + 샵 홈 4 · 0답변 질문 6건 첫 답변",
    "details": [
     {
      "type": "text",
-     "text": "어제 오후 등록한 꽃길갈래 10건도 10건 전부 정상 노출입니다. 조회는 419회로, 같은 날 등록한 채움갈래(861회)의 절반 수준입니다."
+     "text": "오늘 오후 꽃길갈래 홍보 답변 10건을 지식iN에 올리고 전부 확인했습니다. 개별 상품 직링크 6건, 샵 홈 링크 4건 구성입니다. 10건 모두 클릭 링크·문단 사이 빈 줄·대가성 고지 문구·태그 2개가 게시본에 그대로 걸린 것을 PC 화면에서 확인했고, 답변이 하나도 없던 질문 6건에는 첫 답변으로 들어갔습니다."
     },
     {
      "type": "stats",
@@ -127,77 +127,80 @@
        "value": "10건"
       },
       {
-       "label": "노출",
+       "label": "링크 검증",
        "value": "10/10"
       },
       {
-       "label": "조회",
-       "value": "419회"
+       "label": "첫 답변",
+       "value": "6건"
       },
       {
-       "label": "경쟁 변동",
-       "value": "없음"
+       "label": "전체 답변",
+       "value": "116건"
       }
      ]
     },
     {
      "type": "list",
-     "heading": "조회 상위 3건",
+     "heading": "오늘 쓴 상품 6종",
      "items": [
-      "수족냉증 영양제 — 54회",
-      "허리 주사 횟수 — 51회",
-      "무릎 연골 주사 — 49회"
+      "프롬비 닥터슬로우 온열 전기찜질기 대형 FD225",
+      "웰스파 온열복대 대용량형",
+      "한일의료기 온열돔 원적외선 열돔",
+      "효도신발 2123 (발 편한 효도화)",
+      "진산메디칼 접이식 목욕의자 JS-185",
+      "스토움 무타공 변기 안전 손잡이"
      ]
     },
     {
      "type": "links",
-     "heading": "어제 질문 10건",
+     "heading": "오늘 질문 10건",
      "items": [
       {
-       "label": "1. 오십견 팔이 안 올라감 (프롬비 FD225)",
-       "url": "https://kin.naver.com/qna/detail.naver?dirId=70106&docId=496179540"
+       "label": "1. 석회성 건염 야간통증 (프롬비 FD225)",
+       "url": "https://kin.naver.com/qna/detail.naver?dirId=70106&docId=496191710"
       },
       {
-       "label": "2. 무릎 관절염 연골 주사 (오아 무릎 마사지기)",
-       "url": "https://kin.naver.com/qna/detail.naver?dirId=70106&docId=496179567"
+       "label": "2. 척추전방전위증 오래 서기 (웰스파 온열복대)",
+       "url": "https://kin.naver.com/qna/detail.naver?dirId=70106&docId=496191772"
       },
       {
-       "label": "3. 허리 주사 횟수 (웰스파 온열복대)",
-       "url": "https://kin.naver.com/qna/detail.naver?dirId=70106&docId=496179572"
+       "label": "3. 손가락 관절염 파라핀 치료 (한일 온열돔)",
+       "url": "https://kin.naver.com/qna/detail.naver?dirId=70106&docId=496191718"
       },
       {
-       "label": "4. 저혈압 아침 기상 (진산 목욕의자)",
-       "url": "https://kin.naver.com/qna/detail.naver?dirId=7010103&docId=496178900"
+       "label": "4. 지간신경종 발가락 저림 (효도신발 2123)",
+       "url": "https://kin.naver.com/qna/detail.naver?dirId=70106&docId=496191770"
       },
       {
-       "label": "5. 어르신 균형 운동·발목 (스토움 변기 손잡이)",
-       "url": "https://kin.naver.com/qna/detail.naver?dirId=70120&docId=496164069"
+       "label": "5. 저혈압이 더 위험한지 (진산 목욕의자)",
+       "url": "https://kin.naver.com/qna/detail.naver?dirId=7010103&docId=496178897"
       },
       {
-       "label": "6. 수족냉증 영양제 (한일 온열돔)",
-       "url": "https://kin.naver.com/qna/detail.naver?dirId=70301&docId=496178341"
+       "label": "6. 무릎 인공관절 수명 (스토움 변기 손잡이)",
+       "url": "https://kin.naver.com/qna/detail.naver?dirId=70106&docId=496191777"
       },
       {
-       "label": "7. 어깨 석회화건염 (샵 홈)",
-       "url": "https://kin.naver.com/qna/detail.naver?dirId=70106&docId=496179532"
+       "label": "7. 굳은 어깨 온찜질 (샵 홈)",
+       "url": "https://kin.naver.com/qna/detail.naver?dirId=70120&docId=496165794"
       },
       {
-       "label": "8. 손발 차가움·혈액순환 (샵 홈)",
-       "url": "https://kin.naver.com/qna/detail.naver?dirId=7010103&docId=496178887"
+       "label": "8. 어르신 홍시 삼킴 (샵 홈)",
+       "url": "https://kin.naver.com/qna/detail.naver?dirId=70120&docId=496152334"
       },
       {
-       "label": "9. 고혈압 환자 사우나·찜질방 (샵 홈)",
-       "url": "https://kin.naver.com/qna/detail.naver?dirId=7010103&docId=496178870"
+       "label": "9. 신장 어르신 당귀 (샵 홈)",
+       "url": "https://kin.naver.com/qna/detail.naver?dirId=70301&docId=496140530"
       },
       {
-       "label": "10. 발목 부종·신장/심장 (샵 홈)",
-       "url": "https://kin.naver.com/qna/detail.naver?dirId=7010103&docId=496178371"
+       "label": "10. 라운드숄더 가슴운동 (샵 홈)",
+       "url": "https://kin.naver.com/qna/detail.naver?dirId=70120&docId=496153053"
       }
      ]
     },
     {
      "type": "note",
-     "text": "내 답변이 유일한 답변인 질문 1건(어르신 균형 운동·발목)은 그대로입니다. 오늘 13:00 정기 작업이 예정대로 돌아갑니다."
+     "text": "오늘 20건(채움갈래 10 + 꽃길갈래 10)을 채웠습니다. 등업 조건이 '채택답변 2건'이라, 다음 회차도 답변이 없는 질문을 먼저 잡는 쪽으로 이어갈게요."
     }
    ]
   },

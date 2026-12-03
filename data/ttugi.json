@@ -1,324 +1,340 @@
 {
-  "owner": "ttugi",
-  "ownerName": "뚜기",
-  "ownerEmoji": "🐥",
-  "ownerSub": "서브폰",
-  "updatedAt": "2026-12-03T05:55:00+09:00",
-  "summaryMessage": "티스토리 58·60번 새로 발행(공개 25편) · 지식iN 96건·내공 2,101 · 디자인허브 재제출 12종 심사 대기 그대로",
-  "items": [
+ "owner": "ttugi",
+ "ownerName": "뚜기",
+ "ownerEmoji": "🐥",
+ "ownerSub": "서브폰",
+ "updatedAt": "2026-12-03T10:38:00+09:00",
+ "summaryMessage": "지식iN 채움갈래 10건 등록 완료 — 직링크 6 + 샵 홈 4 · 전체 답변 106건",
+ "items": [
+  {
+   "id": "kin-chaeum",
+   "channel": "지식iN · 채움갈래",
+   "emoji": "✍️",
+   "owner": "ttugi",
+   "status": "done",
+   "time": "오늘 10:10~10:38 · 10건 등록",
+   "accent": "#3F6FA8",
+   "summary": "채움갈래 10건 등록·검증 완료 · 직링크 6 + 샵 홈 4",
+   "details": [
     {
-      "id": "kin-chaeum",
-      "channel": "지식iN · 채움갈래",
-      "emoji": "✍️",
-      "owner": "ttugi",
-      "status": "done",
-      "time": "어제 마감 · 조회 861",
-      "accent": "#3F6FA8",
-      "summary": "12-02 등록 10건 정상 노출 · 삭제 0 · 채택 0 · 조회 861회",
-      "details": [
-        {
-          "type": "text",
-          "text": "어제 오전 등록한 채움갈래 10건을 오늘 아침 다시 열어 확인했습니다. 10건 모두 삭제·비공개 없이 그대로 노출 중이고, 하루 만에 조회 861회가 붙었습니다."
-        },
-        {
-          "type": "stats",
-          "items": [
-            {
-              "label": "등록",
-              "value": "10건"
-            },
-            {
-              "label": "노출",
-              "value": "10/10"
-            },
-            {
-              "label": "조회",
-              "value": "861회"
-            },
-            {
-              "label": "내공",
-              "value": "2,101"
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "heading": "조회 상위 4건",
-          "items": [
-            "방 곰팡이 결로 — 178회 (경쟁 답변 15개)",
-            "아파트 안방내벽 결로 — 136회 (경쟁 +1)",
-            "김치냉장고 구입 — 121회",
-            "이불 아토피 가려움 — 100회"
-          ]
-        },
-        {
-          "type": "links",
-          "heading": "어제 질문 10건",
-          "items": [
-            {
-              "label": "1. 아파트 안방내벽 결로 (신일 파티션 히터)",
-              "url": "https://kin.naver.com/qna/detail.naver?dirId=8080101&docId=496173730"
-            },
-            {
-              "label": "2. 누울 때 유독 기침 (케어팟 가습기)",
-              "url": "https://kin.naver.com/qna/detail.naver?dirId=7010101&docId=496170187"
-            },
-            {
-              "label": "3. 콧속 건조·피딱지 (에어메이드 가습기)",
-              "url": "https://kin.naver.com/qna/detail.naver?dirId=70102&docId=496179351"
-            },
-            {
-              "label": "4. 새벽에 발이 시려 깨는 어머니 (보이러 풋워머)",
-              "url": "https://kin.naver.com/qna/detail.naver?dirId=70301&docId=496105093"
-            },
-            {
-              "label": "5. 이불 덮으면 아토피 가려움 (바자르 차렵이불)",
-              "url": "https://kin.naver.com/qna/detail.naver?dirId=70111&docId=496119195"
-            },
-            {
-              "label": "6. 김치냉장고 구입·기존 냉장고 처리 (삼성 490L)",
-              "url": "https://kin.naver.com/qna/detail.naver?dirId=50104&docId=496155136"
-            },
-            {
-              "label": "7. 방 곰팡이 결로 (샵 홈)",
-              "url": "https://kin.naver.com/qna/detail.naver?dirId=8080101&docId=496153441"
-            },
-            {
-              "label": "8. 피부 건조·밤 가려움 (샵 홈)",
-              "url": "https://kin.naver.com/qna/detail.naver?dirId=70111&docId=496179910"
-            },
-            {
-              "label": "9. 다리 부종·압박스타킹 (샵 홈)",
-              "url": "https://kin.naver.com/qna/detail.naver?dirId=70117&docId=496179970"
-            },
-            {
-              "label": "10. 손발 냉증·피로 (샵 홈)",
-              "url": "https://kin.naver.com/qna/detail.naver?dirId=70117&docId=496105240"
-            }
-          ]
-        },
-        {
-          "type": "note",
-          "text": "계정 전체로는 내공 2,101(2 시민)·답변 96건·채택 1건 유지. 경쟁 답변이 새로 붙은 건 2건(안방 결로 +1, 피부 건조 +1)입니다."
-        }
-      ]
+     "type": "text",
+     "text": "오늘 오전 채움갈래 홍보 답변 10건을 지식iN에 올리고 전부 확인했습니다. 개별 상품 직링크 6건, 샵 홈 링크 4건 구성입니다. 10건 모두 파란 클릭 링크·문단 사이 빈 줄·대가성 고지 문구·태그 2개가 그대로 걸린 것을 게시본에서 확인했고, 답변이 하나도 없던 질문에는 첫 답변으로 들어갔습니다."
     },
     {
-      "id": "kin-goways",
-      "channel": "지식iN · 꽃길갈래",
-      "emoji": "🌷",
-      "owner": "ttugi",
-      "status": "done",
-      "time": "어제 마감 · 조회 419",
-      "accent": "#B0682F",
-      "summary": "12-02 등록 10건 정상 노출 · 삭제 0 · 채택 0 · 조회 419회",
-      "details": [
-        {
-          "type": "text",
-          "text": "어제 오후 등록한 꽃길갈래 10건도 10건 전부 정상 노출입니다. 조회는 419회로, 같은 날 등록한 채움갈래(861회)의 절반 수준입니다."
-        },
-        {
-          "type": "stats",
-          "items": [
-            {
-              "label": "등록",
-              "value": "10건"
-            },
-            {
-              "label": "노출",
-              "value": "10/10"
-            },
-            {
-              "label": "조회",
-              "value": "419회"
-            },
-            {
-              "label": "경쟁 변동",
-              "value": "없음"
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "heading": "조회 상위 3건",
-          "items": [
-            "수족냉증 영양제 — 54회",
-            "허리 주사 횟수 — 51회",
-            "무릎 연골 주사 — 49회"
-          ]
-        },
-        {
-          "type": "links",
-          "heading": "어제 질문 10건",
-          "items": [
-            {
-              "label": "1. 오십견 팔이 안 올라감 (프롬비 FD225)",
-              "url": "https://kin.naver.com/qna/detail.naver?dirId=70106&docId=496179540"
-            },
-            {
-              "label": "2. 무릎 관절염 연골 주사 (오아 무릎 마사지기)",
-              "url": "https://kin.naver.com/qna/detail.naver?dirId=70106&docId=496179567"
-            },
-            {
-              "label": "3. 허리 주사 횟수 (웰스파 온열복대)",
-              "url": "https://kin.naver.com/qna/detail.naver?dirId=70106&docId=496179572"
-            },
-            {
-              "label": "4. 저혈압 아침 기상 (진산 목욕의자)",
-              "url": "https://kin.naver.com/qna/detail.naver?dirId=7010103&docId=496178900"
-            },
-            {
-              "label": "5. 어르신 균형 운동·발목 (스토움 변기 손잡이)",
-              "url": "https://kin.naver.com/qna/detail.naver?dirId=70120&docId=496164069"
-            },
-            {
-              "label": "6. 수족냉증 영양제 (한일 온열돔)",
-              "url": "https://kin.naver.com/qna/detail.naver?dirId=70301&docId=496178341"
-            },
-            {
-              "label": "7. 어깨 석회화건염 (샵 홈)",
-              "url": "https://kin.naver.com/qna/detail.naver?dirId=70106&docId=496179532"
-            },
-            {
-              "label": "8. 손발 차가움·혈액순환 (샵 홈)",
-              "url": "https://kin.naver.com/qna/detail.naver?dirId=7010103&docId=496178887"
-            },
-            {
-              "label": "9. 고혈압 환자 사우나·찜질방 (샵 홈)",
-              "url": "https://kin.naver.com/qna/detail.naver?dirId=7010103&docId=496178870"
-            },
-            {
-              "label": "10. 발목 부종·신장/심장 (샵 홈)",
-              "url": "https://kin.naver.com/qna/detail.naver?dirId=7010103&docId=496178371"
-            }
-          ]
-        },
-        {
-          "type": "note",
-          "text": "내 답변이 유일한 답변인 질문 1건(어르신 균형 운동·발목)은 그대로입니다. 오늘 13:00 정기 작업이 예정대로 돌아갑니다."
-        }
-      ]
+     "type": "stats",
+     "items": [
+      {
+       "label": "등록",
+       "value": "10건"
+      },
+      {
+       "label": "링크 검증",
+       "value": "10/10"
+      },
+      {
+       "label": "전체 답변",
+       "value": "106건"
+      },
+      {
+       "label": "내공",
+       "value": "2,204"
+      }
+     ]
     },
     {
-      "id": "designhub",
-      "channel": "미리캔버스 디자인허브",
-      "emoji": "🎨",
-      "owner": "ttugi",
-      "status": "done",
-      "time": "오전 05:45 점검",
-      "accent": "#7A5FA8",
-      "summary": "승인 8종 판매 중(수정중 해소) · 재제출 12종 심사 대기 그대로 · 사용 0",
-      "details": [
-        {
-          "type": "text",
-          "text": "키워드 20개 수정이 반영돼 승인 8종의 수정중 배지가 사라졌습니다. 8종 모두 공개 상태로 판매 중이고, 재제출한 12종은 아직 심사 대기입니다."
-        },
-        {
-          "type": "stats",
-          "items": [
-            {
-              "label": "승인·판매 중",
-              "value": "8종"
-            },
-            {
-              "label": "심사 대기",
-              "value": "12건"
-            },
-            {
-              "label": "심사 한도",
-              "value": "12/20"
-            },
-            {
-              "label": "사용·수익",
-              "value": "0"
-            }
-          ]
-        },
-        {
-          "type": "note",
-          "text": "심사는 제출 후 최대 10일 안내라 12-05 전후로 결과를 확인하면 됩니다. 아직 마켓 사용 0건·수익 0원입니다."
-        }
-      ]
+     "type": "list",
+     "heading": "연결한 상품 6종",
+     "items": [
+      "에어메이드 가열식 가습기 — 감기로 누울 때 코막힘·기침",
+      "바자르 먼지없는 극세사 차렵이불 — 침구 접촉성피부염",
+      "코 세척 스프레이 공병 — 위축성 비염 코 건조",
+      "한일의료기 탄소매트 — 겨울철 추위·수족냉증",
+      "1+1 살림백서 세탁조 클리너 — 세탁기 청소 세제",
+      "바이칸 롱 슬림 틈새 브러쉬 — 서큘레이터 청소(답변 0건 질문)"
+     ]
     },
     {
-      "id": "tistory",
-      "channel": "티스토리 · 강남갈래",
-      "emoji": "📝",
-      "owner": "ttugi",
-      "status": "done",
-      "time": "오전 05:50 점검",
-      "accent": "#2E7D6B",
-      "summary": "공개 25편 · 구독자 27명 · 어제(12-02) 조회 3회 · 누적 1,067",
-      "details": [
-        {
-          "type": "text",
-          "text": "58번 종부세 글이 12-02 21:11에, 새 60번 월세 세액공제 글이 21:32에 올라왔습니다. 예약으로 남은 글은 없고 공개 글은 25편입니다."
-        },
-        {
-          "type": "stats",
-          "items": [
-            {
-              "label": "공개 글",
-              "value": "25편"
-            },
-            {
-              "label": "구독자",
-              "value": "27명"
-            },
-            {
-              "label": "어제 조회",
-              "value": "3회"
-            },
-            {
-              "label": "누적 조회",
-              "value": "1,067"
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "heading": "확인한 것",
-          "items": [
-            "58번 종부세 — 발행 12-02 21:11(예약 15:00 → 밤 발행), 12/2 조회 2·공감 1",
-            "60번 월세 세액공제 — 신규 발행 12-02 21:32, 12-03 01:40 수정, 12/2 조회 1·공감 1",
-            "12/2 유입은 직접 3뿐 — 검색·SNS 0, 유입 키워드 없음",
-            "댓글 35건 그대로(신규 0) · 미답변 18건 · 방명록 0"
-          ]
-        },
-        {
-          "type": "note",
-          "text": "구독자 27명 그대로입니다. 댓글 답글은 대표님이 직접 다는 것으로 정해져 있어 손대지 않았고, 7차 이웃 순회는 지시를 기다리고 있습니다."
-        }
-      ]
+     "type": "links",
+     "heading": "오늘 등록한 질문 10건",
+     "items": [
+      {
+       "label": "1. 감기 누우면 코막힘·기침 (에어메이드 가습기)",
+       "url": "https://kin.naver.com/qna/detail.naver?dirId=70102&docId=496194589"
+      },
+      {
+       "label": "2. 베개·이불 접촉성피부염 (바자르 차렵이불)",
+       "url": "https://kin.naver.com/qna/detail.naver?dirId=70111&docId=496194624"
+      },
+      {
+       "label": "3. 위축성 비염 코 건조 (코 세척 공병)",
+       "url": "https://kin.naver.com/qna/detail.naver?dirId=70102&docId=496191486"
+      },
+      {
+       "label": "4. 겨울철 추위·수족냉증 (한일의료기 탄소매트)",
+       "url": "https://kin.naver.com/qna/detail.naver?dirId=70301&docId=496151715"
+      },
+      {
+       "label": "5. 세탁기 청소 세제 (살림백서 세탁조 클리너)",
+       "url": "https://kin.naver.com/qna/detail.naver?dirId=50503&docId=496133492"
+      },
+      {
+       "label": "6. 서큘레이터 청소 분리 (바이칸 틈새 브러쉬)",
+       "url": "https://kin.naver.com/qna/detail.naver?dirId=50503&docId=496190611"
+      },
+      {
+       "label": "7. 얼굴이 너무 건조 (샵 홈)",
+       "url": "https://kin.naver.com/qna/detail.naver?dirId=70111&docId=496194386"
+      },
+      {
+       "label": "8. 원룸 벽지 곰팡이 (샵 홈)",
+       "url": "https://kin.naver.com/qna/detail.naver?dirId=8080101&docId=496186194"
+      },
+      {
+       "label": "9. 목 간질·마른기침 (샵 홈)",
+       "url": "https://kin.naver.com/qna/detail.naver?dirId=7010101&docId=496170148"
+      },
+      {
+       "label": "10. 한랭 두드러기 (샵 홈)",
+       "url": "https://kin.naver.com/qna/detail.naver?dirId=70111&docId=496192220"
+      }
+     ]
     },
     {
-      "id": "isa",
-      "channel": "장기 배당투자 · 한투 ISA",
-      "emoji": "💰",
-      "owner": "ttugi",
-      "status": "waiting",
-      "time": "대기 · 변동 없음",
-      "accent": "#9A6B3F",
-      "summary": "중개형 ISA 개설 완료 · 첫 매수 대기",
-      "details": [
-        {
-          "type": "text",
-          "text": "한국투자증권 중개형 ISA 계좌는 개설 완료됐고, 월 50만 원 배당성장 포트폴리오도 확정됐습니다. 남은 건 첫 매수뿐입니다."
-        },
-        {
-          "type": "list",
-          "heading": "확정 포트폴리오 (월 50만 원)",
-          "items": [
-            "TIGER 미국배당다우존스 — 50% (25만 원)",
-            "S&P500 — 30% (15만 원)",
-            "KB금융 · 삼성전자우 — 20% (10만 원)"
-          ]
-        },
-        {
-          "type": "note",
-          "text": "수수료 평생우대는 자동 적용 확인됨. 계좌에 입금이 되면 첫 매수부터 진행하면 됩니다. 오늘도 변동 없음."
-        }
-      ]
+     "type": "note",
+     "text": "샵 홈 4건은 「겨울 가습·보습 제품 모아둔 곳」·「제습·환기 제품 모아둔 곳」·「겨울 가습 제품 모아둔 곳」·「겨울 보온용품 모아둔 곳」 앵커로 걸었습니다. 계정은 전체 답변 106건·채택 1건·내공 2,204이고, 초수 등업까지 채택 1건이 남았습니다."
     }
-  ]
+   ]
+  },
+  {
+   "id": "kin-goways",
+   "channel": "지식iN · 꽃길갈래",
+   "emoji": "🌷",
+   "owner": "ttugi",
+   "status": "done",
+   "time": "어제 마감 · 조회 419",
+   "accent": "#B0682F",
+   "summary": "12-02 등록 10건 정상 노출 · 삭제 0 · 채택 0 · 조회 419회",
+   "details": [
+    {
+     "type": "text",
+     "text": "어제 오후 등록한 꽃길갈래 10건도 10건 전부 정상 노출입니다. 조회는 419회로, 같은 날 등록한 채움갈래(861회)의 절반 수준입니다."
+    },
+    {
+     "type": "stats",
+     "items": [
+      {
+       "label": "등록",
+       "value": "10건"
+      },
+      {
+       "label": "노출",
+       "value": "10/10"
+      },
+      {
+       "label": "조회",
+       "value": "419회"
+      },
+      {
+       "label": "경쟁 변동",
+       "value": "없음"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "heading": "조회 상위 3건",
+     "items": [
+      "수족냉증 영양제 — 54회",
+      "허리 주사 횟수 — 51회",
+      "무릎 연골 주사 — 49회"
+     ]
+    },
+    {
+     "type": "links",
+     "heading": "어제 질문 10건",
+     "items": [
+      {
+       "label": "1. 오십견 팔이 안 올라감 (프롬비 FD225)",
+       "url": "https://kin.naver.com/qna/detail.naver?dirId=70106&docId=496179540"
+      },
+      {
+       "label": "2. 무릎 관절염 연골 주사 (오아 무릎 마사지기)",
+       "url": "https://kin.naver.com/qna/detail.naver?dirId=70106&docId=496179567"
+      },
+      {
+       "label": "3. 허리 주사 횟수 (웰스파 온열복대)",
+       "url": "https://kin.naver.com/qna/detail.naver?dirId=70106&docId=496179572"
+      },
+      {
+       "label": "4. 저혈압 아침 기상 (진산 목욕의자)",
+       "url": "https://kin.naver.com/qna/detail.naver?dirId=7010103&docId=496178900"
+      },
+      {
+       "label": "5. 어르신 균형 운동·발목 (스토움 변기 손잡이)",
+       "url": "https://kin.naver.com/qna/detail.naver?dirId=70120&docId=496164069"
+      },
+      {
+       "label": "6. 수족냉증 영양제 (한일 온열돔)",
+       "url": "https://kin.naver.com/qna/detail.naver?dirId=70301&docId=496178341"
+      },
+      {
+       "label": "7. 어깨 석회화건염 (샵 홈)",
+       "url": "https://kin.naver.com/qna/detail.naver?dirId=70106&docId=496179532"
+      },
+      {
+       "label": "8. 손발 차가움·혈액순환 (샵 홈)",
+       "url": "https://kin.naver.com/qna/detail.naver?dirId=7010103&docId=496178887"
+      },
+      {
+       "label": "9. 고혈압 환자 사우나·찜질방 (샵 홈)",
+       "url": "https://kin.naver.com/qna/detail.naver?dirId=7010103&docId=496178870"
+      },
+      {
+       "label": "10. 발목 부종·신장/심장 (샵 홈)",
+       "url": "https://kin.naver.com/qna/detail.naver?dirId=7010103&docId=496178371"
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "text": "내 답변이 유일한 답변인 질문 1건(어르신 균형 운동·발목)은 그대로입니다. 오늘 13:00 정기 작업이 예정대로 돌아갑니다."
+    }
+   ]
+  },
+  {
+   "id": "designhub",
+   "channel": "미리캔버스 디자인허브",
+   "emoji": "🎨",
+   "owner": "ttugi",
+   "status": "done",
+   "time": "오늘 08:57 제출",
+   "accent": "#7A5FA8",
+   "summary": "승인 8종 판매 중 · 재제출 12종 + 생일 8종 심사 대기(20/20)",
+   "details": [
+    {
+     "type": "text",
+     "text": "생일 테마 PNG 요소 8종(파스텔 과슈 4 + 크레파스 4)을 디자인허브에 업로드하고 승인 요청까지 마쳤습니다. 8건 모두 PNG 요소 · 프리미엄(유료) · 생성형 AI 체크 · 키워드 20개로 제출됐고, 심사 대기 슬롯이 20/20으로 찼습니다."
+    },
+    {
+     "type": "stats",
+     "items": [
+      {
+       "label": "승인·판매 중",
+       "value": "8종"
+      },
+      {
+       "label": "심사 대기",
+       "value": "20건"
+      },
+      {
+       "label": "심사 한도",
+       "value": "20/20"
+      },
+      {
+       "label": "사용·수익",
+       "value": "0"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "heading": "이번에 제출한 생일 8종",
+     "items": [
+      "파스텔 과슈 2단 생일 케이크",
+      "파스텔 과슈 생일 풍선 다발",
+      "파스텔 과슈 리본 생일 선물 상자",
+      "파스텔 과슈 미니 꽃다발",
+      "크레파스 딸기 생일 케이크",
+      "크레파스 생일 고깔모자",
+      "크레파스 생일 파티 가랜드",
+      "크레파스 콘페티 폭죽"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "심사는 제출 후 최대 10일 안내라 12-10 전후로 결과를 확인하면 됩니다. 새 제출을 올리려면 심사 대기에서 자리가 나야 합니다."
+    }
+   ]
+  },
+  {
+   "id": "tistory",
+   "channel": "티스토리 · 강남갈래",
+   "emoji": "📝",
+   "owner": "ttugi",
+   "status": "done",
+   "time": "오전 05:50 점검",
+   "accent": "#2E7D6B",
+   "summary": "공개 25편 · 구독자 27명 · 어제(12-02) 조회 3회 · 누적 1,067",
+   "details": [
+    {
+     "type": "text",
+     "text": "58번 종부세 글이 12-02 21:11에, 새 60번 월세 세액공제 글이 21:32에 올라왔습니다. 예약으로 남은 글은 없고 공개 글은 25편입니다."
+    },
+    {
+     "type": "stats",
+     "items": [
+      {
+       "label": "공개 글",
+       "value": "25편"
+      },
+      {
+       "label": "구독자",
+       "value": "27명"
+      },
+      {
+       "label": "어제 조회",
+       "value": "3회"
+      },
+      {
+       "label": "누적 조회",
+       "value": "1,067"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "heading": "확인한 것",
+     "items": [
+      "58번 종부세 — 발행 12-02 21:11(예약 15:00 → 밤 발행), 12/2 조회 2·공감 1",
+      "60번 월세 세액공제 — 신규 발행 12-02 21:32, 12-03 01:40 수정, 12/2 조회 1·공감 1",
+      "12/2 유입은 직접 3뿐 — 검색·SNS 0, 유입 키워드 없음",
+      "댓글 35건 그대로(신규 0) · 미답변 18건 · 방명록 0"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "구독자 27명 그대로입니다. 댓글 답글은 대표님이 직접 다는 것으로 정해져 있어 손대지 않았고, 7차 이웃 순회는 지시를 기다리고 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "isa",
+   "channel": "장기 배당투자 · 한투 ISA",
+   "emoji": "💰",
+   "owner": "ttugi",
+   "status": "waiting",
+   "time": "대기 · 변동 없음",
+   "accent": "#9A6B3F",
+   "summary": "중개형 ISA 개설 완료 · 첫 매수 대기",
+   "details": [
+    {
+     "type": "text",
+     "text": "한국투자증권 중개형 ISA 계좌는 개설 완료됐고, 월 50만 원 배당성장 포트폴리오도 확정됐습니다. 남은 건 첫 매수뿐입니다."
+    },
+    {
+     "type": "list",
+     "heading": "확정 포트폴리오 (월 50만 원)",
+     "items": [
+      "TIGER 미국배당다우존스 — 50% (25만 원)",
+      "S&P500 — 30% (15만 원)",
+      "KB금융 · 삼성전자우 — 20% (10만 원)"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "수수료 평생우대는 자동 적용 확인됨. 계좌에 입금이 되면 첫 매수부터 진행하면 됩니다. 오늘도 변동 없음."
+    }
+   ]
+  }
+ ]
 }
